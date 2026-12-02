@@ -1,18 +1,15 @@
 ---
-
 title: Millennial Malaise
 date: 2026-12-02 00:00:00
 tags:
+  - CareerDevelopment
+  - Leadership
+  - EmployeeEngagement
+  - TalentManagement
+  - FutureOfWork
+  - Millennials
 
-- CareerDevelopment
-- Leadership
-- EmployeeEngagement
-- TalentManagement
-- FutureOfWork
-- Millennials
-
-  published: true
-
+published: true
 ---
 
 ![A senior professional stood on top of a skyscraper looking down on vice city](/images/management/gta.webp)
@@ -28,6 +25,8 @@ _Why capable senior leaders drift into post-game autopilot, and what organisatio
 And then comes the strangest part of the game: standing in the middle of Leonida, the fictional Florida of the latest GTA, with no story mission markers left on the radar.
 
 You can still drive around. You can go scuba diving, run taxi fares, manage properties, or clear low-stakes side quests on autopilot. You have the skills to execute every remaining task effortlessly. Yet without a main storyline pulling you forward, the adrenaline disappears. You aren't failing. You're just drifting.
+
+## <!--more -->
 
 I hit my own "credits roll" moment when I realised that this was it. It didn't matter how many more certifications I earned or how many extra activities I picked up; I would still be doing the same job. The feeling that there was nothing left to strive for left me deflated, and everything felt like a rehash. Since then, I've noticed how many of my peers are standing on the same street corner.
 

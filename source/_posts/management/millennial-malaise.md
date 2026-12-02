@@ -63,15 +63,16 @@ _Full disclosure: I work at CGI, so I've seen and experienced one version of the
 
 It's one illustration, not proof that the problem is solved. Even well-designed dual-track models aren't immune to drift. An Expert title removes the structural ceiling, but it doesn't remove the pressures that pull people back into post-game autopilot:
 
-1. **Delivery Gravity.** Utilisation targets and day-to-day client governance can gradually crowd out R&D, proposition building, and genuine architectural innovation.
-2. **Multi-Year Predictability.** Repeating familiar transformation patterns across consecutive engagements, even at a senior advisory level, recreates the side-quest effect if the problem space stops evolving.
+1. **Delivery Gravity.** In some organisations without dedicated time purposely carved out, utilisation targets and day-to-day client governance can gradually crowd out R&D, proposition building, and genuine architectural innovation.
+
+2. **Multi-Year Predictability.** Repeating familiar transformation patterns across consecutive engagements, even at a senior advisory level, can recreate the side-quest effect if the problem space stops evolving.
 3. **External Pressures.** A title can't offset macro-economic realities, shifting expectations around purpose, or the natural mid-life reassessment of where our energy earns the highest personal return.
 
 ## Designing Expansion Packs for Senior Talent
 
 Structural tracks are the foundation, but only the foundation. Sustaining momentum in the senior ranks takes deliberate curation. To keep people engaged beyond the main campaign, organisations need to build new content into senior roles.
 
-- **Deploy time-boxed "expansion packs."** Give senior leaders fixed-term, high-autonomy mandates of six to twelve months, with clear deliverables and clean endpoints: incubating an emerging capability, turning around a complex programme, or building an internal academy to upskill the next cohort. [ADD YOUR OWN EXAMPLE HERE, e.g. a one-sentence description of GTO Futures University and what it does, plus the link.]
+- **Deploy time-boxed "expansion packs."** Give senior leaders fixed-term, high-autonomy mandates of six to twelve months, with clear deliverables and clean endpoints: incubating an emerging capability, turning around a complex programme, or building an internal academy to upskill the next cohort. For example, I helped build the [GTO Futures University](https://www.linkedin.com/feed/update/urn:li:activity:7508132854934020096/), where I built the DevOps course and have trained multiple cohorts of both technical and non-technical staff within the business unit. Seeing them progress and learn new skills has been one of the most rewarding parts of my role.
 
 - **Clear the clutter.** Audit calendars aggressively. Strip out low-value status meetings and redundant reporting so Expert-tier leaders spend their mental capacity on high-value problems rather than administrative maintenance.
 

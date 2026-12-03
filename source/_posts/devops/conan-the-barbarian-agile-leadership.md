@@ -8,13 +8,13 @@ tags:
   - conan
   - leadership
   - agile
-  - devops
+  - DevOps
   - digitalTransformation
   - engineeringCulture
 published: true
 ---
 
-![Conan, Thulsa, Valeria, Subotai, Akira on a battle field](/images/devops/conan-leadership.png)
+![Conan, Thulsa, Valeria, Subotai, Akira on a battle field](/images/DevOps/conan-leadership.png)
 
 ---
 
@@ -24,7 +24,7 @@ published: true
 
 In the chaotic landscape of modern software development and platform support, the "Kingdoms of Monolith" are falling. To survive, those old legacy "kingdoms" must embrace the speed of Agile and the cold hard steel of DevOps. But tools alone don't win battles; leadership and culture does.
 
-To understand how to lead a transformation of the scale of transforming a "kingdom", we look to the rugged age of **High Adventure.** What better way to start off the year than by examining one of my favorite Christmas films (Don't fact check me!), the cult classic Conan the Barbarian, at first glance it doesn't seem like this fantasy tale of swords and sorcery has much to do with the modern world of Devops, but as you've seen from previous articles I can make anything about Devops and enjoy using pop culture to broaden understanding of the concepts and tenets of DevOps and Agile leadership. Why not learn about Devops leadership while indulging in some campy fun with a classic Christmas film (If Die hard counts then a story about a guy in a loincloth is basically a nativity play. ) thats the greatest since Gremlins.
+To understand how to lead a transformation of the scale of transforming a "kingdom", we look to the rugged age of **High Adventure.** What better way to start off the year than by examining one of my favorite Christmas films (Don't fact check me!), the cult classic Conan the Barbarian, at first glance it doesn't seem like this fantasy tale of swords and sorcery has much to do with the modern world of DevOps, but as you've seen from previous articles I can make anything about DevOps and enjoy using pop culture to broaden understanding of the concepts and tenets of DevOps and Agile leadership. Why not learn about DevOps leadership while indulging in some campy fun with a classic Christmas film (If Die hard counts then a story about a guy in a loincloth is basically a nativity play. ) thats the greatest since Gremlins.
 
 ## <!--more -->
 
@@ -34,7 +34,7 @@ For those who don't know about the Conan books or films, let’s talk about our 
 
 Conan isn't just a dumb brute; he is a thief, a pit-fighter, a strategist, and eventually a king. In DevOps, Conan represents the Cross-Functional Lead.
 
-![Conan's T-shaped skills](/images/devops/conan-leadership-tshape.png)
+![Conan's T-shaped skills](/images/DevOps/conan-leadership-tshape.png)
 
 A leader shouldn't just delegate; they must understand the "Steel.", the weapons they wield to accomplish their goals, Conan doesn't wait for a specialized "Wall-Climbing Department" to get into the Tower of Serpents. He has the skills to do it himself but knows when to leverage his team. This is a perfect depiction of the T-Shaped individual, they will not be the expert in all areas but they do have a wide range of skills and experiences to draw from so they can bind a team together and be able to work with everyone to accomplish the goal.
 
@@ -54,7 +54,7 @@ You can’t have a solo hero in DevOps. You need the person who makes the hero l
 
 While Conan is busy being the "Feature Developer" and getting all the screen time, Subotai is in the background providing the IaC (Infrastructure as Code). This is the "Ops" in DevOps and is unfortunately all too often overlooked. Subotai is the one who scouts the perimeter, brings the horses, and provides the cover fire. He doesn't just "support" Conan; he enables him. Without Subotai’s reliable "archery pipeline," Conan would have been **"deprecated"** by a dozen arrows in the first act. In our world Subotai would be the one providing compute power, the Kubernetes platforms, the API gateways, security guardrails, cost management and much more.
 
-Don't treat your Ops or Platform folks like "sidekicks." In a 80s movie, the sidekick often has the best lines and saves the hero's life three times before the end. In DevOps, your "Subotais" are the ones who ensure your 99.9% uptime while the Devs are busy swinging their swords at the latest framework (and I'm not at all biased being the ops side of Devops myself).
+Don't treat your Ops or Platform folks like "sidekicks." In a 80s movie, the sidekick often has the best lines and saves the hero's life three times before the end. In DevOps, your "Subotais" are the ones who ensure your 99.9% uptime while the Devs are busy swinging their swords at the latest framework (and I'm not at all biased being the ops side of DevOps myself).
 
 \* **Valeria: The Spirit of Iterative**
 
@@ -66,7 +66,7 @@ To allow for this kind of speed, leaders must foster a "Psychological Safety" zo
 
 \* **The Wizard (Akiro): The Data-Driven Observer**
 
-Last and by no means least we have **Akiro the Wizard** who chronicles the journey. He doesn't swing the sword, he doesn't manage logistics but he remembers the history and understands the "magic" (the complex telemetry and metrics). Leadership requires Observability. You need a chronicler to measure lead time, cycle time, and mean time to recovery (MTTR). Someone who doesn't work by gut but who uses the hard facts of metrics to tell the story of progress and who can warn the team when the the spirits (system bugs) are coming.
+Last and by no means least we have **Akiro the Wizard** who chronicles the journey. He doesn't swing the sword, he doesn't manage logistics but he remembers the history and understands the "magic" (the complex telemetry and metrics). Leadership requires Observability. You need a chronicler to measure lead time, cycle time, and mean time to recovery (MTTR). Someone who doesn't work by gut but who uses the hard facts of metrics to tell the story of progress and who can warn the team when the spirits (system bugs) are coming.
 
 We can model the real world from those experienced by the world of Conan
 
@@ -83,11 +83,11 @@ Without a Wizard, you are flying blind. A leader must value the data-driven stor
 
 You may be asking yourself how can I determine which type of Conan character each member of my DevOps team is? well finally you can answer that most important question using a 9 box model. This is the model you've likely seen a hundred times, this shows where people fit in your organization, not everyone can be a superstar and nor would you want that.
 
-![9 box Model](/images/devops/conan-9box.jpg)
+![9 box Model](/images/DevOps/conan-9box.jpg)
 
 Now with a Conan twist which should help you identify where each member of your team fit.
 
-![Conan's 9 box Model](/images/devops/conan-9box-custom.png)
+![Conan's 9 box Model](/images/DevOps/conan-9box-custom.png)
 
 ### The War Room: Mapping Your Mercenaries
 
